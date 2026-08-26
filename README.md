@@ -18,3 +18,17 @@ Dhaka, Bangladesh
 
 ## Documentation
 Full technical Atlas archived globally on Amazon and Zenodo. (Author: A.S.M. Imam Hossain).
+# Alpha-Metric-Framework
+### Lead Scientist: A.S.M. Imam Hossain 
+### Academy of Theoretical Physics Research (ATPR)
+
+This repository contains the official technical manuscript and computational proofs for the **Alpha-Metric framework**. 
+
+**Current Status:** Under Peer-Review at **APS Open Science** (Accession Code: **JV10051**).
+
+#### Key Scientific Breakthroughs:
+* **Subatomic:** Numerical derivation of the 0.0003 Weinberg angle shift (99% LEP alignment).
+* **Strong-Field:** Prediction of a 53.2s timing residual for the S2 star orbit at Sgr A*.
+* **Cosmology:** Mechanical resolution of the Hubble Tension and the JWST maturity paradox.
+
+**Data Availability:** All numerical simulations and algorithmic proofs are provided here for the purpose of "Mechanical Transparency" and independent verification.
